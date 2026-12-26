@@ -31,11 +31,12 @@
   <a href="https://github.com/gpustack/gguf-parser-go/security/advisories/GHSA-7c36-pv46-j75r">
     <b>Remote GGUF parsing trusts an attacker-controlled Content-Length</b>
   </a>
+</p>
+<p align="center">
+  <a href="https://github.com/gpustack/gguf-parser-go/security/advisories/GHSA-7c36-pv46-j75r">
+    <b>Crafted archive headers cause unrecoverable out-of-memory crash</b>
+  </a>
   <br>
-  <sub>
-    Memory exhaustion and process termination in <code>gpustack/gguf-parser-go</code><br>
-    High · CVSS 7.5 · <code>GHSA-7c36-pv46-j75r</code> · fixed in 0.28.4
-  </sub>
 </p>
 
 <h3 align="center">Training</h3>
