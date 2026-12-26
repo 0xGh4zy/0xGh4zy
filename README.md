@@ -33,7 +33,7 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/gpustack/gguf-parser-go/security/advisories/GHSA-7c36-pv46-j75r">
+  <a href="https://github.com/bodgit/sevenzip/security/advisories/GHSA-jc9m-8pww-rhff">
     <b>Crafted archive headers cause unrecoverable out-of-memory crash</b>
   </a>
   <br>
